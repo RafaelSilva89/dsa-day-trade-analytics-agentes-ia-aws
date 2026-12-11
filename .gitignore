@@ -1,0 +1,13 @@
+# Chave do Groq: nunca vai para o GitHub
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Backups locais
+*.backup.html
+*.backup.md
+
+# Texto de outro projeto
+post-linkedin.txt
